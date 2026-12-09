@@ -1,0 +1,6 @@
+{
+  "name": "Bus Jam",
+  "description": "Colorful bus parking and passenger boarding puzzle game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
